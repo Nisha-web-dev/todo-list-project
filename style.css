@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eeeaff;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 350px;
+    margin: 100px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #ccc;
+}
+
+h1 {
+    color: purple;
+}
+
+input {
+    padding: 10px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+li {
+    background: #eeeaff;
+    padding: 12px;
+    margin: 10px;
+    list-style: none;
+    border-radius: 5px;
+}
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.stat-box {
+    background: #eeeaff;
+    padding: 10px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.stat-box h3 {
+    font-size: 12px;
+}
+
+.stat-box p {
+    font-size: 22px;
+    font-weight: bold;
+    color: purple;
+}
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+li span {
+    flex: 1;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+li button {
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+li button:hover {
+    opacity: 0.8;
+}
